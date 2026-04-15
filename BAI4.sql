@@ -1,0 +1,15 @@
+create database BAI4 ;
+USE BAI4 ;
+
+-- BẢNG FHONE BAN ĐÂU 
+create table USERS (
+PHONE INT 
+);
+
+-- 2 CÁCH ĐỂ DỔI INT SAN VARCHA LÀ 1 DÙNG MODIFY SỬA CỘT 2 THÊM CỘT PHONE_NEW
+-- C1 
+ALTER TABLE USERS 
+MODIFY PHONE VARCHAR (15) NOT NULL ;
+-- C2 TẠO CỘT MỚI 
+alter TABLE USERS 
+ADD PHONE_NEW varchar(15) NOT NULL ;
